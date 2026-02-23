@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #e6f7ff;
+}
+
+h1 {
+    color: darkblue;
+}
+
+input {
+    padding: 8px;
+    margin: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AquaTrace</title>
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <!-- QR Scanner Library -->
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            color: white;
+
+            /* Fish Background Image */
+            background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 250vh;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 50, 0.6);
+            height: 250vh;
+            padding-top: 60px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        input {
+            padding: 12px;
+            width: 250px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: none;
+            background-color: #00bfff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        button:hover {
+            background-color: #009acd;
+        }
+
+        #reader {
+            width: 300px;
+            margin: 30px auto;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: 300;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="overlay">
+
+    <h1>AquaTrace</h1>
+    <p>Scan QR Code or Enter Product ID</p>
+
+    <input type="text" id="productId" placeholder="Enter Product ID">
+    <button onclick="showDetails()">Check</button>
+    <br><br>
+
+<div id="reader" style="width:300px; margin:auto;"></div>
+
+<br>
+
+<button onclick="startScanner()">Start Scanner</button>
+<button onclick="stopScanner()">Stop Scanner</button>
+
+    <div id="reader"></div>
+
+    <div id="result"></div>
+    <br><br>
+<a href="about.html" style="color:white; font-size:18px;">About Us</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
